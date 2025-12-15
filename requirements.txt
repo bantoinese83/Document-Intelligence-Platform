@@ -1,0 +1,23 @@
+fastapi
+uvicorn[standard]
+sqlmodel>=0.0.14
+psycopg2-binary
+pgvector
+python-multipart
+
+pytesseract
+pdf2image
+pillow
+
+sentence-transformers
+
+pydantic>=2.0
+pydantic-settings
+
+# Logging and UI
+loguru>=0.7.0
+halo>=0.0.31
+
+# Development tools
+ruff>=0.1.0
+
